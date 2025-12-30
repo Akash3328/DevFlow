@@ -1,5 +1,5 @@
 <div align="center">
- 
+
 
   <div>
     <img src="https://img.shields.io/badge/-Next.js-black?style=for-the-badge&logo=nextdotjs&logoColor=white" />
@@ -51,7 +51,7 @@ While the project is course-guided, it reflects **hands-on implementation, exper
 
 ---
 
-## 🔋 Features
+## Features
 
 👉 **Authentication**: Secure sign-in using Email/Password and OAuth providers (Google & GitHub).
 
@@ -79,7 +79,7 @@ While the project is course-guided, it reflects **hands-on implementation, exper
 
 ---
 
-##  Quick Start
+## Quick Start
 
 Follow these steps to set up the project locally.
 
@@ -101,34 +101,41 @@ cd devflow-nextjs-platform
 ```
 
 ---
-## 📦 Install Dependencies
+
+### Install Dependencies
 
 ```bash
 npm install
 ```
 
-# Create a .env file in the root directory:
+---
 
-## Database
+## Create a .env file in the root directory:
+
+### Database
+
 MONGODB_URI=
 
-## Authentication
+### Authentication
+
 AUTH_GOOGLE_ID=
 AUTH_GOOGLE_SECRET=
 AUTH_GITHUB_ID=
 AUTH_GITHUB_SECRET=
 AUTH_SECRET=
 NEXTAUTH_URL=http://localhost:3000
+
 ---
-## OpenAI
+
+### OpenAI
+
 OPENAI_API_KEY=
 
+### Editor
 
-
-## Editor
 NEXT_PUBLIC_TINY_EDITOR_API_KEY=
 
-## App
+##@ App
 NEXT_PUBLIC_SERVER_URL=http://localhost:3000
 NODE_ENV=development
 
@@ -140,7 +147,10 @@ Copy code
 npm run dev
 Open http://localhost:3000 in your browser.
 
-# 📚 Learning Outcomes
+---
+
+# Learning Outcomes
+
 Through this project, I gained hands-on experience with:
 
 Next.js App Router & Server Components
@@ -157,7 +167,8 @@ Scalable UI architecture with Tailwind & ShadCN
 
 Debugging and production-style workflows
 
-# 🔮 Future Improvements
+# Future Improvements
+
 Full TypeScript migration
 
 Role-based access control
@@ -168,13 +179,14 @@ Real-time notifications
 
 Advanced moderation tools
 
-# 🙏 Acknowledgment
- 
+# Acknowledgment
+
 This project was built as part of an advanced Next.js course, serving as a guided learning experience to understand how modern full-stack platforms are designed and implemented.
 
 ---
 
-## 👨‍💻 Author
+## Author
+
 **Akash Odedara**  
 🎓 NEXT.JS | Backend Development | Full Stack Learner  
 🔗 [LinkedIn](https://www.linkedin.com/in/akashodedara3328)
